@@ -1,0 +1,1 @@
+# juri7046-cmyk.github.io
